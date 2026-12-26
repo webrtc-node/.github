@@ -13,7 +13,7 @@ npm install @webrtc-node/webrtc
 ```
 
 [Get started](https://github.com/webrtc-node/webrtc#quick-start) ·
-[Documentation](https://github.com/webrtc-node/webrtc/tree/main/docs) ·
+[Documentation](https://webrtc-node.github.io/webrtc/) ·
 [npm](https://www.npmjs.com/org/webrtc-node) ·
 [Report a security problem](https://github.com/webrtc-node/webrtc/security/policy)
 
